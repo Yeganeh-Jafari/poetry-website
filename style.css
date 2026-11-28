@@ -1,0 +1,40 @@
+html {
+    background-color: #FFF2E0;
+}
+
+.author {
+    font-weight: bold;
+}
+
+.poem {
+    font-size: 1.5rem;
+    line-height: 2;
+
+  
+}
+
+li {
+    list-style: none;
+    
+}
+
+a {
+    text-decoration: none;
+    color: #8D493A;
+    font-size: 1.3rem;
+    transition: 0.5s;
+ 
+}
+
+a:hover {
+    color: #C08552;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+nav {
+    border-bottom: #C08552 solid;
+    
+}
