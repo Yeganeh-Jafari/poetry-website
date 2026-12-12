@@ -16,6 +16,11 @@ body {
     line-height: 2;
 }
 
+
+h1 {
+    font-size:clamp(1.5rem, 6vw, 2rem);
+}
+
 li {
     list-style: none;  
 }
@@ -68,12 +73,20 @@ figure {
 }
 
 
-.tile:hover figure{
-    transform: translateY(-10px);
-}
+@media (hover:hover) and (pointer: fine) {
 
-.tile:hover img{
-    box-shadow: 5px 5px 5px -2px black;
+    .tile:hover figure{
+        transform: translateY(-10px);
+    }
+
+    .tile:hover img{
+        box-shadow: 5px 5px 5px -2px black;
+    }
+
+    footer a:hover {
+        color: #C08552;
+    }
+
 }
 
 
@@ -115,6 +128,25 @@ footer ul {
    line-height: 30px;
 }
 
-footer a:hover {
-    color: #C08552;
+
+
+
+@media (max-width:480px) {
+    nav img {
+        width: 60%;
+        height: auto;
+    }
+
+    .tiles {
+        grid-template: 1fr 1fr / 1fr;
+    }
+
+
+    nav {
+        align-items: center;
+    }
+
+    nav ul {
+        padding: 0;
+    }
 }
